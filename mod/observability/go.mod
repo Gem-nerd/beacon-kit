@@ -1,6 +1,6 @@
 module github.com/berachain/beacon-kit/mod/observability
 
-go 1.23.0
+go 1.25.0
 
 require github.com/cosmos/cosmos-sdk v0.50.9
 
