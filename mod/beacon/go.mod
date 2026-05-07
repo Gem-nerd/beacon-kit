@@ -1,6 +1,6 @@
 module github.com/berachain/beacon-kit/mod/beacon
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/berachain/beacon-kit/mod/async v0.0.0-20240816230528-f52c938c20cc
@@ -8,7 +8,7 @@ require (
 	github.com/berachain/beacon-kit/mod/errors v0.0.0-20240806211103-d1105603bfc0
 	github.com/berachain/beacon-kit/mod/log v0.0.0-20240809202957-3e3f169ad720
 	github.com/berachain/beacon-kit/mod/primitives v0.0.0-20240820191615-398849c34954
-	golang.org/x/sync v0.8.0
+	golang.org/x/sync v0.20.0
 )
 
 require (
